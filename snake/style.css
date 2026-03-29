@@ -1,0 +1,30 @@
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background-color: pink;
+    margin: 0;
+    padding: 20px;
+}
+
+h1 {
+    color: #333;
+    margin-bottom: 20px;
+}
+
+canvas {
+    background-color: #eee;
+    border: 2px solid #333;
+    display: block;
+    margin-bottom: 20px;
+}
+
+.score-panel {
+    font-size: 1.2em;
+    color: #555;
+}
+
+/* 这些样式将在JS中动态绘制，但为了结构清晰，先保留 */
+/* .snake-segment { background-color: green; } */
+/* .food { background-color: red; } */

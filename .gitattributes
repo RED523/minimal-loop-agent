@@ -1,0 +1,17 @@
+# 默认：按路径自动判断文本/二进制；检出时统一换行策略
+* text=auto eol=lf
+
+# 常见源码与配置
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.json text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.js text eol=lf
+
+# Windows 脚本若存在，保留 CRLF
+*.bat text eol=crlf
+*.cmd text eol=crlf
